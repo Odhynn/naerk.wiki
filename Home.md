@@ -10,9 +10,11 @@
 
 ### styling
 - [ ] wikitables
+- [ ] dynamic date, calculations between dates/events
 
 ### cartography
 - [ ] local raster evaluation and redesign
   - [ ] initial v.5 shoreline to guide redesign away from actual distortions due to cylindrical projection
 - [ ] vector implementation in GIS
 - [ ] interactive / webmaps
+
