@@ -10,7 +10,8 @@
 
 ### styling
 - [ ] wikitables
-- [ ] dynamic date, calculations between dates/events
+- [ ] dynamic date, calculations between dates
+- [ ] theming layers ([check](https://github.com/tyrekosi/quartz_gruvbox/tree/main))
 
 ### cartography
 - [ ] local raster evaluation and redesign
